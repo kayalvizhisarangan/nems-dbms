@@ -1,0 +1,42 @@
+[
+  {
+    "payment_id": "P901",
+    "reg_id": "R501",
+    "amount": 1500,
+    "payment_mode": "UPI",
+    "payment_date": "2026-02-11",
+    "status": "Completed"
+  },
+  {
+    "payment_id": "P902",
+    "reg_id": "R502",
+    "amount": 1800,
+    "payment_mode": "NetBanking",
+    "payment_date": "2026-02-13",
+    "status": "Completed"
+  },
+  {
+    "payment_id": "P903",
+    "reg_id": "R503",
+    "amount": 1600,
+    "payment_mode": "Debit Card",
+    "payment_date": "2026-02-15",
+    "status": "Completed"
+  },
+  {
+    "payment_id": "P904",
+    "reg_id": "R504",
+    "amount": 1500,
+    "payment_mode": "UPI",
+    "payment_date": "2026-02-16",
+    "status": "Pending"
+  },
+  {
+    "payment_id": "P905",
+    "reg_id": "R505",
+    "amount": 1600,
+    "payment_mode": "Credit Card",
+    "payment_date": "2026-02-19",
+    "status": "Completed"
+  }
+]

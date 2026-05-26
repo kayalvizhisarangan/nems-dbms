@@ -1,0 +1,30 @@
+[
+  {
+    "exam_id": "E301",
+    "exam_name": "GATE 2026",
+    "date": "2026-04-15",
+    "subject_id": "CS01",
+    "subject_name": "Computer Science"
+  },
+  {
+    "exam_id": "E302",
+    "exam_name": "JEE Advanced 2026",
+    "date": "2026-05-20",
+    "subject_id": "PH01",
+    "subject_name": "Physics"
+  },
+  {
+    "exam_id": "E303",
+    "exam_name": "NEET 2026",
+    "date": "2026-05-05",
+    "subject_id": "BI01",
+    "subject_name": "Biology"
+  },
+  {
+    "exam_id": "E304",
+    "exam_name": "CAT 2026",
+    "date": "2026-11-24",
+    "subject_id": "MBA01",
+    "subject_name": "Management Aptitude"
+  }
+]

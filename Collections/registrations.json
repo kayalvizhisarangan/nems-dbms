@@ -1,0 +1,32 @@
+[
+  {
+    "reg_id": "R501",
+    "student_id": "S101",
+    "exam_id": "E301",
+    "registration_date": "2026-02-10"
+  },
+  {
+    "reg_id": "R502",
+    "student_id": "S102",
+    "exam_id": "E302",
+    "registration_date": "2026-02-12"
+  },
+  {
+    "reg_id": "R503",
+    "student_id": "S103",
+    "exam_id": "E303",
+    "registration_date": "2026-02-14"
+  },
+  {
+    "reg_id": "R504",
+    "student_id": "S104",
+    "exam_id": "E301",
+    "registration_date": "2026-02-15"
+  },
+  {
+    "reg_id": "R505",
+    "student_id": "S105",
+    "exam_id": "E303",
+    "registration_date": "2026-02-18"
+  }
+]

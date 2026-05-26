@@ -1,0 +1,30 @@
+[
+  {
+    "center_id": "C601",
+    "center_name": "Chennai Examination Center",
+    "location": "Chennai",
+    "capacity": 500,
+    "contact": "04422334455"
+  },
+  {
+    "center_id": "C602",
+    "center_name": "Bangalore Examination Center",
+    "location": "Bangalore",
+    "capacity": 600,
+    "contact": "08022334455"
+  },
+  {
+    "center_id": "C603",
+    "center_name": "Mumbai Examination Center",
+    "location": "Mumbai",
+    "capacity": 450,
+    "contact": "02222334455"
+  },
+  {
+    "center_id": "C604",
+    "center_name": "Hyderabad Examination Center",
+    "location": "Hyderabad",
+    "capacity": 400,
+    "contact": "04022334455"
+  }
+]

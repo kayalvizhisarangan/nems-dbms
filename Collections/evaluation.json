@@ -1,0 +1,32 @@
+[
+  {
+    "eval_id": "EV801",
+    "student_id": "S101",
+    "exam_id": "E301",
+    "marks_assigned": 82
+  },
+  {
+    "eval_id": "EV802",
+    "student_id": "S102",
+    "exam_id": "E302",
+    "marks_assigned": 90
+  },
+  {
+    "eval_id": "EV803",
+    "student_id": "S103",
+    "exam_id": "E303",
+    "marks_assigned": 75
+  },
+  {
+    "eval_id": "EV804",
+    "student_id": "S104",
+    "exam_id": "E301",
+    "marks_assigned": 88
+  },
+  {
+    "eval_id": "EV805",
+    "student_id": "S105",
+    "exam_id": "E303",
+    "marks_assigned": 91
+  }
+]

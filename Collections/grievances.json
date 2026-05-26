@@ -1,0 +1,20 @@
+[
+  {
+    "grievance_id": "G001",
+    "hallticket_no": "HT2026001",
+    "description": "Wrong center assigned",
+    "status": "Resolved"
+  },
+  {
+    "grievance_id": "G002",
+    "hallticket_no": "HT2026002",
+    "description": "Marks discrepancy",
+    "status": "Under Review"
+  },
+  {
+    "grievance_id": "G003",
+    "hallticket_no": "HT2026003",
+    "description": "Seating allocation conflict",
+    "status": "Pending"
+  }
+]
